@@ -1,0 +1,21 @@
+*** Shop2LLM Changelog ***
+
+2026-06-07 - version 1.0.2
+
+* Added - HPOS (High Performance Order Storage) compatibility
+* Added - WooCommerce Marketplace support
+* Fixed - Remove invalid contributor
+
+2026-06-04 - version 1.0.1
+
+* Fixed - permission_callback granting access when API key is empty
+* Fixed - Settings save clearing API key from missing form field
+* Fixed - Author URI and readme URLs
+* Fixed - Add wp_unslash before sanitize_text_field on POST inputs
+* Fixed - Proper escaping for dynamic HTML attributes and display values
+* Removed - load_plugin_textdomain (WP 4.6+ auto-loads)
+* Update - Tested up to 7.0
+
+2026-05-29 - version 1.0.0
+
+* Initial release

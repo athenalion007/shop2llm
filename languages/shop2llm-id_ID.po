@@ -1,0 +1,280 @@
+# Shop2LLM - Translation Template
+# Copyright (C) 2026 FinCore
+# This file is distributed under GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Shop2LLM 1.0.0\n"
+"Report-Msgid-Bugs-To: https://api.aiproductscout.shop/fincore/v1/page/prolanding\n"
+"POT-Creation-Date: 2026-05-31 12:00+0800\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-05-31 12:00+0800\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: id_ID <LL@li.org>\n"
+"Language: id_ID\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: FinCore\n"
+"X-Domain: shop2llm\n"
+
+#: shop-to-llm.php
+msgid "Shop2LLM requires WooCommerce to be installed and active. <a href=\"%s\">Go back</a>"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Unauthorized"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Settings saved."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Get your products discovered by ChatGPT and AI-powered search engines."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Daily AI Visibility"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "API Calls Today"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "/ %d remaining"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "AI-Ready Product Pages"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "AI Store Directory"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "12 AI Search Engines"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "AI Bots Visited Today"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "What does this mean for your store?"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Each API call = your store was connected to an AI."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Each crawler visit = an AI search engine indexed your products — making them discoverable by consumers."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "⚠ API calls running low — upgrade to Pro for unlimited."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Your store is active and visible to AI today."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Your store is ready — AI activity will appear here as it happens."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "AI Search Activity"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "No AI searches today yet. When a consumer asks an AI (like ChatGPT) about your products, the search terms and matched products will appear here — so you can see what consumers are asking AI about your store."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "What consumers asked AI about your store today (%d searches):"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Latest first"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Oldest first"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Most results"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Fewest results"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Search Term"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Products Found"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Results"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Time"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "%d found"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "No match"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Showing latest 15 of %d searches. Upgrade to Pro for full search analytics."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "AI crawler visits today (%d visits from %d platforms):"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "AI Platform"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Showing latest 10 of %d visits."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Connection Status"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Store"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Connection"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Connected"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Self-hosted, zero latency"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Disabled"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Tools Available"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Test It Yourself"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Paste this config into your ChatGPT to verify your store is AI-ready. This connects your ChatGPT to your store — a quick way to confirm everything works."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "💡 Consumers can't search your store yet. This config only connects your own ChatGPT. For consumers to discover your products through ChatGPT, Claude, Gemini and more, you need the always-on cloud connection — available in Pro."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Copy Config"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Then: ChatGPT Desktop → Settings → Developer → Connect App → paste and save."
+msgstr ""
+
+#: shop-to-llm.php
+msgid "API Key"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Copy"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "AI Endpoint"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "AI Platforms"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Free"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Pro"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Settings"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Enable"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Enabled — store is visible to AI agents"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Product Search"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Enabled — AI can search your catalog"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Cart & Checkout"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "AI agents add to cart, checkout, and track orders"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Save Settings"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Upgrade to Shop2LLM Pro"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "5 AI tools, 6 platforms, unlimited calls, analytics dashboard — $9/mo"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "Upgrade to Pro →"
+msgstr ""
+
+#: shop-to-llm.php
+msgid "2 AI tools (search, product detail) — 5 total with Pro"
+msgstr ""
+
+#: shop-to-llm.php
+
+#: shop-to-llm.php
+msgid "Shop2LLM product feed for ChatGPT, Bing Copilot, Google AI Overview, and Perplexity"
+msgstr ""
